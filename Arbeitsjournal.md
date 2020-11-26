@@ -1,3 +1,8 @@
+# Inhaltsverzeichnis
+* [12.11.2020](#12-november-2020)
+* [19.11.2020](#19-november-2020)
+* [26.11.2020](#26-november-2020)
+
 # 12. November 2020
 * aufsetzten des Repositorys
 * erstellen des Projekt-Boardes und befüllen mit den Issues
