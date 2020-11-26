@@ -10,3 +10,9 @@
 * automatisches ausführen eines Buildes wenn auf einen Branch gepusht wird
 * automatisches deployment auf unser dev auf heroku wenn ein Pull-request erstellt wird
 * erstellen der GUI-Mockups
+
+# 26. November 2020
+* Erweiterung des Projekt-Boardes mit neuen Issues.
+* Das Menu-Design wurde umgesetzt. (Hintergrundfarbe kann sich noch ändern)
+* Das generieren der UUID wurde im Backend hinzugefügt.
+* Das erhalten und speichern der UUID wurde im Frontend hinzugefügt.
