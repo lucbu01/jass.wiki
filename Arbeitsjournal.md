@@ -26,5 +26,5 @@
 
 ## 3. Dezember 2020
 * Websocket implementiert, sodass eine Benutzer-Id zur Wiedererkennung gespeichert wird. [Wurde über das vergangene Wochenende fertiggestellt]
-* Das Spielfeld-Design wurde umgesetzt. (Die aktuellen Bilder sind Hartkodiert und nur als Beispiel gedacht)
+* Das Spielfeld-Design wurde umgesetzt. (Die aktuellen Bilder sind Hartkodiert und dienen nur als Beispiele)
 * Das erstellen und beitreten eines Spiels ist nun möglich.
