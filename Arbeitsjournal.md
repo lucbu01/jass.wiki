@@ -2,6 +2,7 @@
 * [12.11.2020](#12-november-2020)
 * [19.11.2020](#19-november-2020)
 * [26.11.2020](#26-november-2020)
+* [03.12.2020](#3-dezember-2020)
 
 ## 12. November 2020
 * aufsetzten des Repositorys
@@ -22,3 +23,5 @@
 * Das generieren der UUID wurde im Backend hinzugefügt.
 * Das erhalten und speichern der UUID wurde im Frontend hinzugefügt.
 * Erstellung der Datenstruktur
+
+## 3. Dezember 2020
