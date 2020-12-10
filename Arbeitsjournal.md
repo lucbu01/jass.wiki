@@ -34,3 +34,4 @@
 * Multiplayer kann erstellt werden.
 * Spielfeld wurde weiter modelliert.
 * Alle Änderungen wurden zusammen gemerged.
+* Die Namen der Spieler werden neben dem Spielfeld angezeigt.
