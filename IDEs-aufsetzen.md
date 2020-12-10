@@ -1,4 +1,5 @@
 # Eclipse IDE (Backend)
+* [JDK installieren](https://adoptopenjdk.net/) (mindestens Version 11)
 * [Eclipse Installer herunterladen](https://www.eclipse.org/downloads/)
 * Eclipse Installer ausführen
   * **Eclipse IDE for Java EE Developers** installieren
@@ -8,6 +9,15 @@
 * Lombok in Eclipse integrieren
   * [Lombok herunterladen](https://projectlombok.org/download)
   * [Lombok installieren](https://projectlombok.org/setup/eclipse)
+
+## Backend in Eclipse importieren
+* Eclipse starten
+* Import Wizard starten (File > Import...)
+* Gradle auswählen & **Next** klicken(Gradle > Existing Gradle Project)
+* Wenn der Welcome Screen erscheint, **Next** klicken
+* Den Ordner auswählen, wo das Git Repository geklont wurde und dann den Unterordner `backend` verwenden
+* **Finish** klicken
+* Gradle Projekt wurde importiert
 
 # Visual Studio Code (Frontend)
 * [Visual Studio Code Installer herunterladen](https://code.visualstudio.com/)
@@ -19,3 +29,12 @@
   * [Git Graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph)
   * [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
   * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+
+## Frontend in Visual Studio Code importieren
+* [NodeJs installieren](https://nodejs.org/en/download/)
+* Visual Studio Code starten
+* Ordner öffnen
+  * File > Open Folder...
+  * Den Ordner auswählen, wo das Git Repository geklont wurde und dann den Unterordner `frontend` verwenden
+* Terminal öffnen (Terminal > New Terminal)
+* Den Befehl `npm install` ausführen
