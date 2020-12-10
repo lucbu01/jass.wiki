@@ -19,9 +19,20 @@
 * **Finish** klicken
 * Gradle Projekt wurde importiert
 
+## Backend starten
+
+### Command Line
+* CMD/Powershell/Bash öffnen
+* Zum Unterordner `backend` vom Git-Repo navigieren
+* Den Befehl `./gradlew bootRun` ausführen
+
+### Eclipse
+* Shortcut [Ctrl] + [3] anwenden
+* Nach **Boot Dashboard** suchen und entsprechende View auswählen
+* Den Server local > jass auswählen und ausführen
+
 # Visual Studio Code (Frontend)
-* [Visual Studio Code Installer herunterladen](https://code.visualstudio.com/)
-* Visual Studio Code Installer ausführen
+* [Visual Studio Code installieren](https://code.visualstudio.com/)
 * Folgende VSCode-Extensions über den Marketplace installieren
   * [Angular Language Services](https://marketplace.visualstudio.com/items?itemName=Angular.ng-template)
   * [Angular Schematics](https://marketplace.visualstudio.com/items?itemName=cyrilletuzi.angular-schematics)
@@ -38,3 +49,6 @@
   * Den Ordner auswählen, wo das Git Repository geklont wurde und dann den Unterordner `frontend` verwenden
 * Terminal öffnen (Terminal > New Terminal)
 * Den Befehl `npm install` ausführen
+
+## Frontend starten
+* Befehl `npm run start:localhost` im entsprechenden VSCode-Terminal ausführen
