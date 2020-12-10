@@ -3,6 +3,7 @@
 * [19.11.2020](#19-november-2020)
 * [26.11.2020](#26-november-2020)
 * [03.12.2020](#3-dezember-2020)
+* [10.12.2020](#10-dezember-2020)
 
 ## 12. November 2020
 * aufsetzten des Repositorys
@@ -28,3 +29,8 @@
 * Websocket implementiert, sodass eine Benutzer-Id zur Wiedererkennung gespeichert wird. [Wurde über das vergangene Wochenende fertiggestellt]
 * Das Spielfeld-Design wurde umgesetzt. (Die aktuellen Bilder sind Hartkodiert und dienen nur als Beispiele)
 * Das erstellen und beitreten eines Spiels ist nun möglich.
+
+## 10. Dezember 2020
+* Multiplayer kann erstellt werden.
+* Spielfeld wurde weiter modelliert.
+* Alle Änderungen wurden zusammen gemerged.
