@@ -35,3 +35,5 @@
 * Spielfeld wurde weiter modelliert.
 * Die Namen der Spieler werden neben dem Spielfeld angezeigt.
 * Alle Änderungen wurden zusammen gemerged.
+* Library Updates (ESLint statt TSLint)
+* Wiki erstellt für [IDEs aufsetzen](https://github.com/lucbu01/jass/wiki/IDEs-aufsetzen)
