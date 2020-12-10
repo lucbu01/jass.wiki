@@ -33,5 +33,5 @@
 ## 10. Dezember 2020
 * Multiplayer kann erstellt werden.
 * Spielfeld wurde weiter modelliert.
-* Alle Änderungen wurden zusammen gemerged.
 * Die Namen der Spieler werden neben dem Spielfeld angezeigt.
+* Alle Änderungen wurden zusammen gemerged.
