@@ -4,6 +4,7 @@
 * [26.11.2020](#26-november-2020)
 * [03.12.2020](#3-dezember-2020)
 * [10.12.2020](#10-dezember-2020)
+* [17.12.2020](#17-dezember-2020)
 
 ## 12. November 2020
 * aufsetzten des Repositorys
@@ -37,3 +38,5 @@
 * Alle Änderungen wurden zusammen gemerged.
 * Library Updates (ESLint statt TSLint)
 * Wiki erstellt für [IDEs aufsetzen](https://github.com/lucbu01/jass/wiki/IDEs-aufsetzen)
+
+## 17. Dezember 2020
