@@ -1,5 +1,5 @@
 # Projektidee
-Eine Webseite, auf der 4 Spieler online miteinander ein Jass Spiel (Schieber) spielen können. Ein Spieler kann ein öffentliches oder ein privates Spiel (privat = Beitreten nur mit Link) erstellen und andere mit einem Link einladen. Zuerst sollen die Basics (Trumpf, Oben, Unten) und wenn die Zeit noch reicht zusätzliche Arten (Gusti, Mery, Slalom) implementiert werden.
+Es wird eine Website erstellt auf welcher Vier Spieler miteinander Jass spielen können. Dabei können diese Spieler einem Öffentlichem Spiel beitreten oder einem privatem Spiel, welches nur über einen speziellen Link geschehen kann. Daraufhin kann ein Spieler eine Spielweise wählen (Trumpf, Oben oder Unten).
 
 # User Stories
 - Als Benutzer möchte ich mir einen Namen geben können.
@@ -8,7 +8,10 @@ Eine Webseite, auf der 4 Spieler online miteinander ein Jass Spiel (Schieber) sp
 - Sofern ein Freund auf den Einladungslink klickt, kann er sich einen Name geben und betretet danach das Spiel.
 - Sobald Vier Spieler zur Verfügung stehen kann das Spiel gestartet werden.
 - Zu Beginn des Spieles erhält jeder Spieler 9 Karten.
-- Ein Spieler kann 
+- Ein Spieler kann danach die Spielweise wählen (Trumpf, Oben, Unten).
+- Danach kann im Uhrzeigersinn eine Karte gespielt werden.
+- Der Spielstand wird nach jeder Runde aktualisiert.
+- Nachdem alle Spieler 9 Karten gespielt haben, werde diese neu verteilt und der nächste Spieler im Uhrzeigersinn kann die Spielweise bestimmen.
 
 # Technologien
 Spring Boot Backend (evtl. mit Websocket)
