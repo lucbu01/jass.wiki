@@ -40,3 +40,6 @@
 * Wiki erstellt für [IDEs aufsetzen](https://github.com/lucbu01/jass/wiki/IDEs-aufsetzen)
 
 ## 17. Dezember 2020
+* Die Benutzer erhalten jetzt beim Betreten des Spiels ihre Karten
+* Eine Mix-Methode wurde so erstellt, dass diese nach jeder Runde die Karten neu sortiert
+* Die ersten Themen für den IPA-Bericht wurden geschrieben
