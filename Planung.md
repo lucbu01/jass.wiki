@@ -3,7 +3,7 @@
 - Luca: Arbeitet vor allem im Backend, übernimmt aber auch kleiner Aufgaben im Frontend, meistens jene, welche im Zusammenhang mit dem Backend stehen.
 - Lars: Arbeitet eigentlich nur im Frontend und übernimmt Grossteile der Dokumentationen.
 ## Zeit
-Da wir vor den Ferien noch einige wichtige Test in der Berufsmatura haben, werden wir eher weniger nach den Lektionen arbeiten. Daher wird ein Grossteil erst in den Weihnachtsferien erledigt.
+Da wir vor den Ferien noch einige wichtige Tests in der Berufsmatura haben, werden wir eher weniger nach den Lektionen arbeiten. Daher wird ein Grossteil erst in den Weihnachtsferien erledigt.
 ### Zeitplan
 - Bis 17.12.2020 23:59: Umsetzung der GUIs & Möglichkeit ein Spiel zu erstellen
 - Bis 03.01.2021 23:59: Fertige Umsetzung des Projektes & vollständige Dokumentation
