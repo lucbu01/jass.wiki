@@ -14,6 +14,6 @@ Es wird eine Website erstellt auf welcher Vier Spieler miteinander Jass spielen 
 - Nachdem alle Spieler 9 Karten gespielt haben, werde diese neu verteilt und der nächste Spieler im Uhrzeigersinn kann die Spielweise bestimmen.
 
 # Technologien
-Spring Boot Backend (evtl. mit Websocket)
-Angular Frontend
-In-Memory-Datenbank (H2)
+- Spring Boot (mit Websocket) als Backend 
+- Angular als Frontend
+- In-Memory-Datenbank (H2)
