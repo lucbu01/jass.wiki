@@ -1,4 +1,15 @@
-# Zeitplan
+# Ressourcen
+## Personen
+- Luca: Arbeitet vor allem im Backend, übernimmt aber auch kleiner Aufgaben im Frontend, meistens jene, welche im Zusammenhang mit dem Backend stehen.
+- Lars: Arbeitet eigentlich nur im Frontend und übernimmt Grossteile der Dokumentationen.
+## Zeit
+Da wir vor den Ferien noch einige wichtige Test in der Berufsmatura haben, werden wir eher weniger nach den Lektionen arbeiten. Daher wird ein Grossteil erst in den Weihnachtsferien erledigt.
+### Zeitplan
+- Bis 17.12.2020 23:59: Umsetzung der GUIs & Möglichkeit ein Spiel zu erstellen
+- Bis 03.01.2021 23:59: Fertige Umsetzung des Projektes & vollständige Dokumentation
+- Bis 07.01.2021 23:59: Puffer für manuelle Tests und Bug Fixes & Überarbeitung der Dokumentation
+- 07.01.2021: Abgabe
+- 14.01.2021: Präsentation & Fachgespräch
 
 # Mockups
 Die Mockups wurden von Hand auf ein Blatt Papier gezeichnet, um einen groben Überblick über das später Aussehen der GUIs zu erhalten.
