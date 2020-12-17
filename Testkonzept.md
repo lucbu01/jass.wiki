@@ -13,3 +13,4 @@ Das Testkonzept beinhaltet eine Auflistung manueller Tests, welche meistens nich
 | 9 |  |  |  |  |
 
 ### Verzicht Performance-Test
+Da grösstenteils sehr wenig Code ausgeführt wird Verzichten wir darauf. Die meisten unserer Daten werden in der In-Memory Datenbank gespeichert und daraufhin über das Internet zum Benutzer weitergegeben.
