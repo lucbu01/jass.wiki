@@ -33,13 +33,15 @@
 
 # Visual Studio Code (Frontend)
 * [Visual Studio Code installieren](https://code.visualstudio.com/)
-* Folgende VSCode-Extensions über den Marketplace installieren
+* Folgende VSCode-Extensions über den Marketplace installieren:<br>
+**Wichtig:** Dabei sind keine Einstellungen zu verändern, wir benutzen die Standardkonfiguration.
   * [Angular Language Services](https://marketplace.visualstudio.com/items?itemName=Angular.ng-template)
   * [Angular Schematics](https://marketplace.visualstudio.com/items?itemName=cyrilletuzi.angular-schematics)
   * [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
   * [Git Graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph)
   * [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
   * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+
 
 ## Frontend in Visual Studio Code importieren
 * [NodeJs installieren](https://nodejs.org/en/download/)
