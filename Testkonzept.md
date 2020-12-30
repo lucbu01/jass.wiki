@@ -5,7 +5,7 @@ Das Testkonzept beinhaltet eine Auflistung manueller Tests, welche meistens nich
 | 1 | Menu | Der Benutzer ruft die Website auf, gibt sich einen Namen und klickt auf Spiel erstellen. Dabei erhält er eine UserId im Lokalen Speicher. Die Website wird geschlossen und erneut angezeigt. Der Benutzer wird erkannt und der zuvor eingegebene Namen wird im Namen-Feld angezeigt. |  | 
 | 2.1 | Lobby | Vier verschiedene Browser (Ingkognito = 1 Browser) werden aufgestartet. Mit dem ersten wird ein Spiel erstellt und die anderen Drei können über die geteilte ID dem Spiel beitreten und die Namen werden automatisch bei den anderen Angezeigt. |  |
 | 2.2 | Lobby | Der Button "Spiel starten" kann erst angeklickt werden, wenn sich Vier Spieler in der Lobby befinden. |  |
-| 3 | Karten verteilen / Mischen  | Nachdem ein Spiel gestartet wurden, werden jedem der Vier Benutzer Neun unterschiedliche Karten angezeigt, welche im Spiel einmalig vorkommen. |  |
+| 3 | Karten Mischen und verteilen | Nachdem ein Spiel gestartet wurden, werden jedem der Vier Benutzer Neun unterschiedliche Karten angezeigt, welche im Spiel einmalig vorkommen. |  |
 | 4 | Jass-Karten | Unterhalb des Spielfeldes werden die deutschen Jass-Karten angezeigt. |  |
 | 5 |  |  |  |
 | 6 |  |  |  |
