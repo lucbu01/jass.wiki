@@ -5,6 +5,7 @@
 * [03.12.2020](#3-dezember-2020)
 * [10.12.2020](#10-dezember-2020)
 * [17.12.2020](#17-dezember-2020)
+* [Schulfreie Zeit](#Schulfreie-Zeit)
 
 ## 12. November 2020
 * aufsetzten des Repositorys
@@ -43,3 +44,6 @@
 * Die Benutzer erhalten jetzt beim Betreten des Spiels ihre Karten.
 * Eine Mix-Methode wurde so erstellt, dass diese nach jeder Runde die Karten neu sortiert.
 * Die ersten Themen für den IPA-Bericht wurden geschrieben.
+
+## Schulfreie Zeit
+* Das Testkonzept wurde erstellt und wird am Ende des Projektes ausgeführt.
