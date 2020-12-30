@@ -1,4 +1,4 @@
-Das Testkonzept beinhaltet eine Auflistung manueller Tests, welche meistens nicht durch Unit- oder e2e-Test abgedeckt werden konnten. Auf Performance-Test und e2e-Test wird verzichtet, der Grund dafür wird am Ende der Seite erläutert.
+Das Testkonzept beinhaltet eine Auflistung manueller Tests, welche meistens nicht durch Unit-Test abgedeckt werden konnten. Auf Performance-Test und e2e-Test wird verzichtet, der Grund dafür wird am Ende der Seite erläutert.
 
 | Test Nummer | Feature  | erwartetes Ergebnis | aktuelles Ergebnis | Notiz |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
