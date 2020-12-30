@@ -2,7 +2,10 @@ Das Testkonzept beinhaltet eine Auflistung manueller Tests, welche meistens nich
 
 | Test Nummer | Feature  | erwartetes Ergebnis | aktuelles Ergebnis |
 | ------------- | ------------- | ------------- | ------------- | 
-| 1 | Menu | Der Benutzer ruft die Website auf, gibt sich einen Namen und klickt auf Spiel erstellen. Dabei erhält er eine UserId im Lokalen Speicher. Die Website wird geschlossen und erneut angezeigt. Der Benutzer wird erkannt und der zuvor eingegebene Namen wird im Namen-Feld angezeigt. |  | 
+| 1.1 | Menu | Der Benutzer ruft die Website auf, gibt sich einen Namen und klickt auf einen der Button. Dabei erhält er eine UserId im Lokalen Speicher. Die Website wird geschlossen und erneut angezeigt. Der Benutzer wird erkannt und der zuvor eingegebene Namen wird im Namen-Feld angezeigt. |  | 
+| 1.2 | Menu | Mit dem Klick auf den Button Spiel erstellen, wird ein spiel erstellt und man erhält eine ID, welche man an potenzielle Mitspieler weitergeben kann. |  |
+| 1.3 | Menu | Nach dem Klick auf den Button Spiel beitreten, kann ich die ID, welche ich von einem "Freund" erhalten habe, eingeben und trete dem Spiel bei. |  |
+| 1.4 | Menu |  |  |
 | 2.1 | Lobby | Vier verschiedene Browser (Ingkognito = 1 Browser) werden aufgestartet. Mit dem ersten wird ein Spiel erstellt und die anderen Drei können über die geteilte ID dem Spiel beitreten und die Namen werden automatisch bei den anderen Angezeigt. |  |
 | 2.2 | Lobby | Der Button "Spiel starten" kann erst angeklickt werden, wenn sich Vier Spieler in der Lobby befinden. |  |
 | 3 | Karten Mischen und verteilen | Nachdem ein Spiel gestartet wurden, werden jedem der Vier Benutzer Neun unterschiedliche Karten angezeigt, welche im Spiel einmalig vorkommen. |  |
