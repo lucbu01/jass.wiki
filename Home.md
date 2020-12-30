@@ -7,5 +7,5 @@
 * [[Kurzfassung|Kurzfassung]] _(To Do)_
 * [[Projektbeschreibung|Projektbeschreibung]]
 * [[Planung|Planung]]
-* [[Testkonzept|Testkonzept]] _(not final)_
+* [[Testkonzept|Testkonzept]] _(not final version)_
 * [[Reflexion|Reflexion]] _(To Do)_
