@@ -4,7 +4,7 @@
 * [[Schnittstellen|Schnittstellen]] _(To Do)_
 
 # IPA-Bericht
-* [[Kurzfassung|Kurzfassung]] _(To Do)_
+* [[Kurzfassung|Kurzfassung]]
 * [[Projektbeschreibung|Projektbeschreibung]]
 * [[Planung|Planung]]
 * [[Testkonzept|Testkonzept]] _(not final version)_
