@@ -5,7 +5,7 @@ Es wird eine Website erstellt auf welcher Vier Spieler miteinander Jass spielen 
 - Als Benutzer möchte ich mir einen Namen geben können.
 - Als Benutzer möchte ich einem Spiel erstellen können.
 - Als Benutzer möchte ich meine Freunde mit einem Link einladen können.
-- Sofern ein Freund auf den Einladungslink klickt, kann er sich einen Name geben und betretet danach das Spiel.
+- Sofern ein Freund einen Einladungslink erhält, kann er sich einen Name geben und betretet danach das Spiel.
 - Sobald Vier Spieler zur Verfügung stehen kann das Spiel gestartet werden.
 - Zu Beginn des Spieles erhält jeder Spieler 9 Karten.
 - Ein Spieler kann danach die Spielweise wählen (Trumpf, Oben oder Unten, Gusti oder Merry, Slalom).
