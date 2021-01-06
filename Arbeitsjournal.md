@@ -51,3 +51,4 @@
 * Es ist nun möglich Karten zu Spielen.
 * Die Regeln wurde ins Spiel integriert.
 * Die Möglichkeit eine Spielvariante (z.B. Trumpf) zu wählen ist nun möglich.
+* Die Codeformatierung wird im CI überprüft.
