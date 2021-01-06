@@ -47,3 +47,6 @@
 
 ## Schulfreie Zeit
 * Das Testkonzept wurde erstellt und wird am Ende des Projektes ausgeführt.
+* Es ist nun möglich Karten zu Spielen.
+* Die Regeln wurde ins Spiel integriert.
+* Die Möglichkeit eine Spielvariante (z.B. Trumpf) zu wählen ist nun möglich.
