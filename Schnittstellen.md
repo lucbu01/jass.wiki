@@ -1,6 +1,6 @@
 # REST Schnittstelle
 
-| REST Schnittstelle | |
+| REST | |
 | - | - |
 | Basis Pfad | `/api` |
 | Verwendung | Die REST-Schnittstelle wird für Interaktionen verwendet, die durch einen nicht angemeldeten Benutzer ausgeführt werden |
