@@ -5,7 +5,7 @@
 * [[IDEs aufsetzen|IDEs aufsetzen]]
 * [[Arbeitsjournal|Arbeitsjournal]]
 * [[Testkonzept|Testkonzept]]
-* [[Schnittstellen|Schnittstellen]]
+* [[Schnittstellenbeschreibung|Schnittstellenbeschreibung]]
 * [[Reflexion|Reflexion]] _(To Do)_
 
 
