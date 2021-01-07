@@ -1755,7 +1755,7 @@ Beispiel-Response
 ```json
 {
   "message": "Dies ist eine Nachricht",
-  "redirectTo": "/history/5ef34d8c-e12e-4bd3-8d61-81556ef35652" // Optional
+  "redirectTo": "/history/5ef34d8c-e12e-4bd3-8d61-81556ef35652" //Optional
 }
 ```
 
