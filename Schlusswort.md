@@ -1,1 +1,2 @@
-(To Do)
+Schlussendlich kann man sagen, dass dies sicherlich ein gelungenes Projekt ist, da es ist jetzt relativ einfach Möglich ist zu Viert zu Jassen mit vielen verschiedenen Spielvarianten.<br>
+Glücklicherweise kann man auch sagen, dass es nie grosse Probleme gab während des Projektes gab, da das Nötige Know-How bereits von mindestens einer Person vorhanden war. Natürlich gäbe es auch einige Verbesserungsmöglichkeiten, welche wir genauer in der Reflexion beschrieben haben.
