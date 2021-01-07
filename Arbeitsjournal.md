@@ -57,4 +57,6 @@
 * Die Fehlermeldungen wurden integriert und danach nochmals überarbeitet.
 
 ## 07. Januar 2021
+* Die Möglichkeit einem öffentlichen Spiel beizutreten wurde geschaffen.
+* Das Spiel wurde nochmals ausgiebig Manuel getestet und Fehler sowie Schreibfehler behoben.
 * 
