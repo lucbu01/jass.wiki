@@ -6,7 +6,7 @@
 * [10.12.2020](#10-dezember-2020)
 * [17.12.2020](#17-dezember-2020)
 * [Schulfreie Zeit](#Schulfreie-Zeit)
-* [07.01.2021](#07-january-2021)
+* [07.01.2021](#07-januar-2021)
 
 ## 12. November 2020
 * aufsetzten des Repositorys
