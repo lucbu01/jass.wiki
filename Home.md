@@ -1,7 +1,7 @@
 # Unterseiten
 * [[Arbeitsjournal|Arbeitsjournal]]
 * [[IDEs aufsetzen|IDEs aufsetzen]]
-* [[Schnittstellen|Schnittstellen]] _(To Do)_
+* [[Schnittstellen|Schnittstellen]]
 
 # IPA-Bericht
 * [[Kurzfassung|Kurzfassung]]
