@@ -1,3 +1,5 @@
-Das Ziel unseres Projektes ist das erstellen einer Website zum Jassen. Dabei kann man zwischen den Spielweisen Trumpf, Oben oder Unten, Gusti oder Merry und Slalom wählen.<br>
-Geplant ist das Projekt bis zum 7. Januar 2021 fertigzustellen, dabei wird sich Luca vor allem aufs Backend konzentrieren, während Lars mehr im Frontend und im Wiki machen wird. Zu beginn werden wir noch keinen grossen Fortschritt erzielen, da wir uns vor den Weihnachtsferien noch auf die Berufsmaturitätsschule konzentrieren.<br>
-Um unser Projekt zu testen werden wir vor allem auf Junit- und manuelle-Tests setzten, da wir e2e- und Performance-Tests für ungeeignet für ein solches Projekt sehen.<br>
+Das Ziel unseres Projektes ist das Erstellen einer Website zum Jassen. Gespielt wird online mit 4 Spieler und dem klassischen "Schieber" ohne weisen. In einem Spiel gibt es mehrere Matches. Für jeden kann abwechslungsweise jeweils ein Spieler zwischen den Spielweisen Trumpf, Oben oder Unten, Gusti oder Merry und Slalom wählen.
+
+Geplant ist das Projekt bis zum 7. Januar 2021 fertigzustellen, wobei sich Luca vor allem aufs Backend und die Spiel-Logik konzentrieren wird, während Lars mehr im Frontend und im Wiki machen wird. Zu Beginn werden wir noch keinen grossen Fortschritt erzielen, da wir uns vor den Weihnachtsferien noch auf die Berufsmaturitätsschule konzentrieren.
+
+Um unser Projekt zu testen werden wir vor allem auf JUnit- und manuelle Tests setzten, da wir e2e- und Performance-Tests für ungeeignet für ein solches Projekt sehen.
