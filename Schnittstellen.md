@@ -84,7 +84,7 @@ Beispiel-Response
 ```
 
 ### Spiel (`/public/game/{gameId}`)
-Zeigt Spiel an und schickt Updates. Bei Updates wird jeweils nicht mehr das ganze Spiel, sondern nur noch Teile geschickt.
+Wenn man einem Spiel noch nicht gejoint ist, wird versucht zu joinen. Zeigt Spiel an und schickt Updates. Bei Updates wird jeweils nicht mehr das ganze Spiel, sondern nur noch Teile geschickt. Fehlermeldungen werden an `/user/private/messages` geschickt, sofern es abonniert wurde.
 
 Beispiel-Response
 ```json
@@ -100,7 +100,7 @@ Beispiel-Response
 "5ef34d8c-e12e-4bd3-8d61-81556ef35652"
 ```
 
-### Spiel wurde erstellt (`/user/private/game/{gameId}/hand`)
+### Meine Hand (`/user/private/game/{gameId}/hand`)
 
 Gibt die aktuellen Karten in der Hand des jeweiligen Spielers zurück und schickt Updates an den Spieler.
 
@@ -116,3 +116,42 @@ Beispiel-Response
 [Alle Jass-Karten](https://github.com/lucbu01/jass/blob/main/backend/src/main/java/ch/bbzw/jass/helper/JassCards.java)
 
 ## Messages (Nachrichten vom Client an den Server)
+
+### Spiel erstellen (`/public/game/create`)
+
+Erstellt ein Spiel. Die Spiele-ID wird dann an `/user/private/game/created` geschickt, sofern es abonniert wurde.
+
+### Öffentliches Spiel erstellen (`/public/game/create-public`)
+
+### Spiel starten (`/public/game/{gameId}/start`)
+
+Versucht ein Spiel zu starten. Fehlermeldungen werden an `/user/private/messages` geschickt, sofern es abonniert wurde.
+
+Erstellt ein öffentliches Spiel. Die Spiele-ID wird dann an `/user/private/game/created` geschickt, sofern es abonniert wurde.
+
+### Ansagen (`/public/game/{gameId}/announce`)
+
+Versucht eine Farbe anzusagen. Fehlermeldungen werden an `/user/private/messages` geschickt, sofern es abonniert wurde.
+
+Beispiel Request
+```json
+"UPSIDE_DOWN"
+```
+[Alle Ansagemöglichkeiten](https://github.com/lucbu01/jass/blob/main/backend/src/main/java/ch/bbzw/jass/model/JassMatchType.java)
+
+### Schieben (`/public/game/{gameId}/shift`)
+
+Versucht zu schieben. Fehlermeldungen werden an `/user/private/messages` geschickt, sofern es abonniert wurde.
+
+### Spielen (`/public/game/{gameId}/play`)
+
+Versucht, eine Karte zu spielen. Fehlermeldungen werden an `/user/private/messages` geschickt, sofern es abonniert wurde.
+
+Beispiel Request
+```json
+{
+  "color": "ACORN",
+  "value": "TEN"
+}
+```
+[Alle Jass-Karten](https://github.com/lucbu01/jass/blob/main/backend/src/main/java/ch/bbzw/jass/helper/JassCards.java)
