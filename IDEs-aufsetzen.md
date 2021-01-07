@@ -1,5 +1,5 @@
 # Eclipse IDE (Backend)
-* [JDK installieren](https://adoptopenjdk.net/) (mindestens Version 11)
+* [JDK installieren](https://adoptopenjdk.net/) (Version 11)
 * [Eclipse Installer herunterladen](https://www.eclipse.org/downloads/)
 * Eclipse Installer ausführen
   * **Eclipse IDE for Java EE Developers** installieren
