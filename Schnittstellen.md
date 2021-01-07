@@ -35,4 +35,84 @@ Response Body Beispiel:
 
 ```
 
+# WebSocket
 
+| WebSocket | |
+| - | - |
+| Technologie | STOMP |
+| Endpunkt | `/ws` |
+| Verwendung | Der WebSocket wird verwendet, um den Spielern immer ohne wiederholende HTTP-Requests den aktuellen Spielstand zuzuschicken |
+
+## Connect Headers
+Die User-Id (user-id:secret), die man durch die REST-Schnittstelle bekommt, muss dem STOMP-Connect als Header mitgegeben werden.
+
+Header-Name: `user`
+
+## Subscriptions (Events, die vom Client abonniert werden können
+
+### Mein Name (`/user/private/name`)
+Gibt den Namen des Spielers zurück und wird anschliessend immer ausgeführt, wenn der Name geändert wurde.
+
+Beispiel-Response
+```
+Luca
+```
+
+### Mein Name (`/user/private/messages`)
+Schickt Nachrichten an den Client, die dem User angezeigt werden sollen (Fehlermeldungen, Tips)
+
+Beispiel-Response
+```json
+{
+  "message": "Dies ist eine Nachricht",
+  "redirectTo": "/history/5ef34d8c-e12e-4bd3-8d61-81556ef35652" // Optional
+}
+```
+
+### Öffentliche Spiele (`/public/games`)
+Zeigt öffentliche Spiele an und schickt updates.
+
+Beispiel-Response
+```json
+[
+  {
+    "id": "5ef34d8c-e12e-4bd3-8d61-81556ef35652",
+    "creator": "Luca",
+    "players": "1"
+  }
+]
+```
+
+### Spiel (`/public/game/{gameId}`)
+Zeigt Spiel an und schickt Updates. Bei Updates wird jeweils nicht mehr das ganze Spiel, sondern nur noch Teile geschickt.
+
+Beispiel-Response
+```json
+// TODO
+```
+
+### Spiel wurde erstellt (`/user/private/game/created`)
+
+Wird abgefeuert, wenn ein Spiel vom User erstellt wurde und enthält die Spiele-ID.
+
+Beispiel-Response
+```json
+"5ef34d8c-e12e-4bd3-8d61-81556ef35652"
+```
+
+### Spiel wurde erstellt (`/user/private/game/{gameId}/hand`)
+
+Gibt die aktuellen Karten in der Hand des jeweiligen Spielers zurück und schickt Updates an den Spieler.
+
+Beispiel-Response
+```json
+[
+  {
+    "color": "ACORN",
+    "value": "TEN"
+  }
+]
+```
+[Alle Jass-Karten](https://github.com/lucbu01/jass/blob/main/backend/src/main/java/ch/bbzw/jass/helper/JassCards.java)
+
+## Messages (Nachrichten vom Client an den Server)
