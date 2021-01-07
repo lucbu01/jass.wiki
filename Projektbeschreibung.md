@@ -11,7 +11,7 @@ Es wird eine Website erstellt, auf welcher Vier Spieler miteinander Jass spielen
 - Ein Spieler kann danach die Spielweise wählen (Trumpf, Oben oder Unten, Gusti oder Merry, Slalom).
 - Danach kann im Gegenuhrzeigersinn eine Karte gespielt werden.
 - Der Spielstand wird nach jeder Runde aktualisiert.
-- Nachdem alle Spieler 9 Karten gespielt haben, werde diese neu verteilt und der nächste Spieler im Uhrzeigersinn kann die Spielweise bestimmen.
+- Nachdem alle Spieler 9 Karten gespielt haben, werden diese neu verteilt und der nächste Spieler im Gegenuhrzeigersinn kann die Spielweise bestimmen.
 - Sobald ein Team 3'000 Punkte erreicht hat, hat dieses Team gewonnen.
 - Am Ende eines Spiel sieht jeder Benutzer nochmal alle Runden und welche Karten dabei gespielt wurden.
 
