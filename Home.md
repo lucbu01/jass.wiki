@@ -1,4 +1,4 @@
-# Inhaltsverzeichnis
+# Inhaltsverzeichnis IPA-Bericht
 * [[Kurzfassung|Kurzfassung]]
 * [[Projektbeschreibung|Projektbeschreibung]]
 * [[Planung|Planung]]
