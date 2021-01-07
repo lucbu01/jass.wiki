@@ -8,7 +8,7 @@ Da wir vor den Ferien noch einige wichtige Tests in der Berufsmatura haben, werd
 - Bis 17.12.2020 23:59: Umsetzung der GUIs & Möglichkeit ein Spiel zu erstellen
 - Bis 06.01.2021 23:59: Fertige Umsetzung des Projektes & vollständige Dokumentation
 - Bis 07.01.2021 23:59: Puffer für manuelle Tests und Bug Fixes & Überarbeitung der Dokumentation
-- 08.01.2021 23:59: Abgabe
+- 08.01.2021: Abgabe
 - 14.01.2021: Präsentation & Fachgespräch
 
 # Mockups
