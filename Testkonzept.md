@@ -20,6 +20,7 @@ Das Testkonzept beinhaltet eine Auflistung manueller Tests, welche meistens nich
 | 8 | Wiederholung | Am Ende eines Spiels werden alle Karten aller Runden nochmals angezeigt. | Ok |
 
 ### Verzicht Performance-Test
-Da grösstenteils sehr wenig Code ausgeführt wird Verzichten wir darauf. Die meisten unserer Daten werden in der bereits als schnell geltenden In-Memory Datenbank gespeichert und daraufhin über das Internet zum Benutzer weitergegeben. Daher macht es aus unserer Sicht keinen Sinn Performance-Tests zu schreiben, da wir über kein Potenzial Verfügen die In-Memory Datenbank zu überarbeiten oder die Internetverbindung unserer Benutzer zu verbessern.
+Da grösstenteils sehr wenig Code ausgeführt wird, verzichten wir auf Performance-Tests. Die meisten unserer Daten werden in der bereits als schnell geltenden In-Memory Datenbank gespeichert und daraufhin über das Internet zum Benutzer weitergegeben. Daher macht es aus unserer Sicht keinen Sinn, Performance-Tests zu schreiben, da wir über kein Potenzial verfügen, die In-Memory Datenbank zu überarbeiten oder die Internetverbindung unserer Benutzer zu verbessern.
+
 ### Verzicht e2e-Test
-Da wir für e2e-Test Vier Benutzer brauchen und daher Vier verschiedene Clients hochfahren müssten, was den Umfang dieses Projektes überschreiten würde, werden wir hier auf e2e-Test verzichten.
+Da wir für e2e-Test vier Benutzer brauchen und daher vier verschiedene Clients hochfahren müssten, was den Umfang dieses Projektes überschreiten würde, werden wir hier auf e2e-Test verzichten.
