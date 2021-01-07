@@ -6,7 +6,7 @@
 * [[Arbeitsjournal|Arbeitsjournal]]
 * [[Testkonzept|Testkonzept]]
 * [[Schnittstellenbeschreibung|Schnittstellenbeschreibung]]
-* [[Reflexion|Reflexion]] _(To Do)_
+* [[Reflexion|https://github.com/lucbu01/jass/wiki/Arbeitsjournal#reflexion]] _(To Do)_
 
 
 
