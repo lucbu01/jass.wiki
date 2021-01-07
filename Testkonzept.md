@@ -2,8 +2,8 @@ Das Testkonzept beinhaltet eine Auflistung manueller Tests, welche meistens nich
 
 | Test Nummer | Feature  | erwartetes Ergebnis | aktuelles Ergebnis |
 | ------------- | ------------- | ------------- | ------------- | 
-| 1.1 | Menu | Der Benutzer ruft die Website auf, gibt sich einen Namen und klickt auf einen der Buttons. Er erhält er eine UserId im Lokalen Speicher. Die Website wird geschlossen und erneut angezeigt. Der Benutzer wird erkannt und der zuvor eingegebene Namen wird im Namen-Feld angezeigt. | Ok | 
-| 1.2 | Menu | Mit dem Klick auf einen der den Button "Privates Spiel erstellen" oder "Öffentliches Spiel erstellen", wird ein spiel erstellt und man erhält einen Link, welche man an potenzielle Mitspieler weitergeben kann. | Ok |
+| 1.1 | Menu | Der Benutzer ruft die Website auf, gibt sich einen Namen und klickt auf einen der Buttons. Er erhält eine UserId im Lokalen Speicher. Die Website wird geschlossen und erneut angezeigt. Der Benutzer wird erkannt und der zuvor eingegebene Namen wird im Namen-Feld angezeigt. | Ok | 
+| 1.2 | Menu | Mit dem Klick auf einen der Buttons "Privates Spiel erstellen" oder "Öffentliches Spiel erstellen", wird ein spiel erstellt und man erhält einen Link, welche man an potenzielle Mitspieler weitergeben kann. | Ok |
 | 1.3 | Menu | Nach dem Klick auf den Button Spiel beitreten, kann ich die ID, welche ich von einem "Freund" erhalten habe, eingeben und trete dem Spiel bei. | Ok |
 | 1.4 | Menu | Ich erhalte einen Link für ein Spiel von einem Freund. Wenn ich darauf klicke, kann ich mir einen Namen geben und beim Klick auf den Button Spiel beitreten, trete ich dem Spiel meines Freundes bei. | Ok |
 | 1.5 | Menu | Mit einem Klick auf den Button Spiel beitreten kann ich nachher alle öffentlichen Spiele sehen und denen beitreten. | Ok |
