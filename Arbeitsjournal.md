@@ -53,5 +53,8 @@
 * Die Regeln wurde ins Spiel integriert.
 * Die Möglichkeit eine Spielvariante (z.B. Trumpf) zu wählen ist nun möglich.
 * Die Codeformatierung wird im CI überprüft.
+* Am Ende eines Spieles werden alle Karten aller Runden nochmals offengelegt.
+* Die Fehlermeldungen wurden integriert und danach nochmals überarbeitet.
 
 ## 07. Januar 2021
+* 
