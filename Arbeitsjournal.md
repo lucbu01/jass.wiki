@@ -7,6 +7,7 @@
 * [17.12.2020](#17-dezember-2020)
 * [Schulfreie Zeit](#Schulfreie-Zeit)
 * [07.01.2021](#07-januar-2021)
+* [Reflexion](#Reflexion)
 
 ## 12. November 2020
 * aufsetzten des Repositorys
@@ -62,3 +63,5 @@
 * Die Wiki-Seite zum IDE aufsetzten wurde nochmals überarbeitet und vervollständigt.
 * Der IPA-Bericht wurde nochmals überprüft und finalisiert.
 * Die Schnittstellen-Dokumentation wurde erstellt.
+
+## Reflexion
