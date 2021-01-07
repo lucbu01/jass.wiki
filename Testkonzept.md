@@ -15,6 +15,7 @@ Das Testkonzept beinhaltet eine Auflistung manueller Tests, welche meistens nich
 | 7.1 | Trumpf | Am Anfang der Runde kann einer der Benutzer die Spielweise bestimmen oder schieben. | Ok |
 | 7.2 | Trumpf | Wenn ich einen Trumpf spiele, alle andern aber nicht, gewinne ich die Runde. | Ok |
 | 7.3 | Trumpf | Wenn ein Trumpf als Erstes gespielt wird, ich aber ein Trumpf-Under habe, diesen nicht spielen muss. | Ok |
+| 8 | Wiederholung | Am Ende eines Spiels werden alle Karten alle Runden nochmals angezeigt. | Ok |
 
 ### Verzicht Performance-Test
 Da grösstenteils sehr wenig Code ausgeführt wird Verzichten wir darauf. Die meisten unserer Daten werden in der bereits als schnell geltenden In-Memory Datenbank gespeichert und daraufhin über das Internet zum Benutzer weitergegeben. Daher macht es aus unserer Sicht keinen Sinn Performance-Tests zu schreiben, da wir über kein Potenzial Verfügen die In-Memory Datenbank zu überarbeiten oder die Internetverbindung unserer Benutzer zu verbessern.
