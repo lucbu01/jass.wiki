@@ -61,3 +61,4 @@
 * Das Spiel wurde nochmals ausgiebig Manuel getestet und Fehler sowie Schreibfehler behoben.
 * Die Wiki-Seite zum IDE aufsetzten wurde nochmals überarbeitet und vervollständigt.
 * Der IPA-Bericht wurde nochmals überprüft und finalisiert.
+* Die Schnittstellen-Dokumentation wurde erstellt.
