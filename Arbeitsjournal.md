@@ -65,3 +65,4 @@
 * Die Schnittstellen-Dokumentation wurde erstellt.
 
 ## Reflexion
+Allem in allem gab es keine grösseren Probleme während dem Projekt, aber natürlich gibt es einige Verbesserungsmöglichkeiten. Die Erste ist sicherlich das Aussehen des Frontendes, welches hier eher eine kleiner Priorität hatte. Des Weitern war auch die Arbeitseinteilung für ein Schulprojekts ehre Suboptimal, da Schlussendlich Luca viel Arbeit im Backend hatte und die Verknüpfungen im Frontend auch direkt implementierte, da dies wesentlich schneller ging, als es Lars nochmals zu erklären.
