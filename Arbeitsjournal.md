@@ -54,4 +54,4 @@
 * Die Möglichkeit eine Spielvariante (z.B. Trumpf) zu wählen ist nun möglich.
 * Die Codeformatierung wird im CI überprüft.
 
-## 07.01.2021
+## 07. Januar 2021
