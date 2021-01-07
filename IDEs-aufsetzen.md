@@ -15,8 +15,8 @@
     * Java > Editor > Save Actions
       * Perform the Selected action on save
       * Format source code (Format all lines)
-      * Organize imports
-      * ![Eclipse Einstellungen](https://user-images.githubusercontent.com/35363738/103891794-c1dd3080-50ea-11eb-9f1c-b03db92a7bda.png)
+      * Organize imports <br>
+      ![Eclipse Einstellungen](https://user-images.githubusercontent.com/35363738/103891794-c1dd3080-50ea-11eb-9f1c-b03db92a7bda.png)
 
 ## Backend in Eclipse importieren
 * Eclipse starten
