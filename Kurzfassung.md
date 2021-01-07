@@ -1,3 +1,3 @@
-Das Ziel unseres Projektes ist das erstellen einer Website zum Jassen. Dabei kann man zwischen den Spielweisen Trumpf, Oben oder Unten wählen.<br>
+Das Ziel unseres Projektes ist das erstellen einer Website zum Jassen. Dabei kann man zwischen den Spielweisen Trumpf, Oben oder Unten, Gusti oder Merry ud Slalom wählen.<br>
 Geplant ist das Projekt bis zum 7. Januar 2021 fertigzustellen, dabei wird sich Luca vor allem aufs Backend konzentrieren, während Lars mehr im Frontend und im Wiki machen wird. Zu beginn werden wir noch keinen grossen Fortschritt erzielen, da wir uns vor den Weihnachtsferien noch auf die Berufsmaturitätsschule konzentrieren.<br>
 Um unser Projekt zu testen werden wir vor allem auf Junit- und manuelle-Tests setzten, da wir e2e- und Performance-Tests für ungeeignet für ein solches Projekt sehen.<br>
